@@ -1413,5 +1413,10 @@
         "bcv_usd": 949.2226,
         "binance_p2p": 1118.05,
         "hora_registro": "11:45 PM"
+    },
+    "2026-12-25": {
+        "bcv_usd": 949.2226,
+        "binance_p2p": 1117.67,
+        "hora_registro": "12:00 AM"
     }
 }
