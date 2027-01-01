@@ -3,16 +3,16 @@
         "usd": 950.7704,
         "eur": 1009.7182
     },
-    "binance_p2p": 1139.97,
+    "binance_p2p": 1140.13,
     "binance_zinli": 1.03,
-    "binance_p2p_sell": 1121.75,
-    "binance_zinli_buy": 1.051,
+    "binance_p2p_sell": 1122.33,
+    "binance_zinli_buy": 1.05,
     "cambio_p2p": {
-        "porcentaje": "0.36%",
+        "porcentaje": "0.01%",
         "estado": "subio",
         "simbolo": "\u25b2"
     },
-    "last_update": "2027-01-01 12:00:25",
+    "last_update": "2027-01-01 12:15:13",
     "config": {
         "currency": "VES",
         "unit": "Bs."
